@@ -2017,7 +2017,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a083c588-e992-4afc-bcbb-feccaba78226")
-		(property "Reference" "SW5"
+		(property "Reference" "SW4"
 			(at 34.29 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2088,7 +2088,7 @@
 		(instances
 			(project "hackpad"
 				(path "/0929b934-ce4b-4e98-9474-abef2190dccc"
-					(reference "SW5")
+					(reference "SW4")
 					(unit 1)
 				)
 			)
