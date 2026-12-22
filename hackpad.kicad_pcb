@@ -6,7 +6,7 @@
 		(thickness 1.6)
 		(legacy_teardrops no)
 	)
-	(paper "A4")
+	(paper "USLetter")
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -5600,6 +5600,82 @@
 				(thickness 0.2)
 			)
 			(justify left bottom)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.Mask")
+		(uuid "afa3dbf6-83c2-4223-876d-68eed37ed3b2")
+		(pts
+			(xy 33 54.5) (xy 124 55)
+		)
+		(height 24.5)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "91"
+			(at 78.5 77.85 0)
+			(layer "F.Mask")
+			(uuid "afa3dbf6-83c2-4223-876d-68eed37ed3b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.Mask")
+		(uuid "f0f26ced-ab36-4f1b-b0be-18dd207d7d26")
+		(pts
+			(xy 110.5 63) (xy 103.5 28.5)
+		)
+		(height 35)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "34.5"
+			(at 144.35 45.75 90)
+			(layer "F.Mask")
+			(uuid "f0f26ced-ab36-4f1b-b0be-18dd207d7d26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 	)
 	(segment
