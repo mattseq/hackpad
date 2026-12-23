@@ -82,9 +82,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "gbr/")
 		)
 	)
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
@@ -142,6 +142,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "adefdf0a-fe64-4bf4-91c6-1d0770b91ea6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2907440"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf0f85fe-72bf-4fa5-a292-28281eb32181")
 			(effects
 				(font
 					(size 1 1)
@@ -390,6 +403,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "22047b83-cb48-459e-8d73-a29eb709a557")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "680e6c24-dabc-4b8f-bbe2-92b7c90a7333")
 			(effects
 				(font
 					(size 1 1)
@@ -1019,6 +1045,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C28310439"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae9df16d-e5d8-4f90-a123-466284a4c2ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/fc352ef9-77c2-4f8a-8d02-8b50ae2892fe")
 		(sheetname "/")
@@ -1216,6 +1255,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fea514f9-392b-4a80-860e-14357899a676")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1508,6 +1560,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e00f42c6-6485-4d2c-9f1d-b7ffc2519738")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2023,6 +2088,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc3c71c2-39ad-41cf-b4a0-02e79a14884f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4939,7 +5017,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PB08_A6_D6_TX-Pad7)")
 			(pinfunction "PB08_A6_D6_TX_7")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "bdcbba1b-e156-4b98-b66b-72cc195bbb28")
 		)
 		(pad "8" thru_hole oval
@@ -4952,7 +5030,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PB09_A7_D7_RX-Pad8)")
 			(pinfunction "PB09_A7_D7_RX_8")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "61bdbf08-9ca5-4229-8eb0-4f43a3e43564")
 		)
 		(pad "9" thru_hole oval
@@ -5030,7 +5108,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-5V-Pad14)")
 			(pinfunction "5V_14")
-			(pintype "passive")
+			(pintype "passive+no_connect")
 			(uuid "2ece9cd6-a268-4cad-baaa-970cb4f0b8e4")
 		)
 		(embedded_fonts no)
@@ -5356,6 +5434,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "DNP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0e66bfe-f534-43e9-b933-41792c2b1ab1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/25234dd7-cc98-402f-8b55-23fc5658eb42")
 		(sheetname "/")
 		(sheetfile "hackpad.kicad_sch")
@@ -5644,6 +5735,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d848aa4b-580e-44ee-a986-7ec4dfeaa497")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6059,6 +6163,54 @@
 		)
 	)
 	(segment
+		(start 41.06 38.62)
+		(end 38.38 38.62)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-PA11_A3_D3)")
+		(uuid "34056db3-8780-40c5-bb03-83be319fcfe8")
+	)
+	(segment
+		(start 37.96 50.0275)
+		(end 39.0825 51.15)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-PA11_A3_D3)")
+		(uuid "90c721ff-57e9-48e8-853d-b92448e3a60f")
+	)
+	(segment
+		(start 37.96 39.04)
+		(end 37.96 50.0275)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-PA11_A3_D3)")
+		(uuid "99b16fe9-adc7-4e66-8783-3ba3a561b1ce")
+	)
+	(segment
+		(start 38.38 38.62)
+		(end 37.96 39.04)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-PA11_A3_D3)")
+		(uuid "9fe49d2a-a865-42e9-b13c-443eee1e0abd")
+	)
+	(segment
+		(start 35.9825 51.15)
+		(end 35.9825 54.4825)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "3582469c-1eb8-4aa1-b631-698da52ab831")
+	)
+	(segment
+		(start 35.9825 54.4825)
+		(end 36 54.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "ceef83f0-4fc8-45d0-a110-05d37a751d9b")
+	)
+	(segment
 		(start 98.670256 40.35)
 		(end 62.81 40.35)
 		(width 0.2)
@@ -6313,54 +6465,6 @@
 		(layer "F.Cu")
 		(net "Net-(U1-PA5_A9_D9_MISO)")
 		(uuid "e947b10d-8e0c-463f-8e88-8d243f15ea4e")
-	)
-	(segment
-		(start 35.9825 51.15)
-		(end 35.9825 54.4825)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "3582469c-1eb8-4aa1-b631-698da52ab831")
-	)
-	(segment
-		(start 35.9825 54.4825)
-		(end 36 54.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "ceef83f0-4fc8-45d0-a110-05d37a751d9b")
-	)
-	(segment
-		(start 41.06 38.62)
-		(end 38.38 38.62)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-PA11_A3_D3)")
-		(uuid "34056db3-8780-40c5-bb03-83be319fcfe8")
-	)
-	(segment
-		(start 37.96 50.0275)
-		(end 39.0825 51.15)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-PA11_A3_D3)")
-		(uuid "90c721ff-57e9-48e8-853d-b92448e3a60f")
-	)
-	(segment
-		(start 37.96 39.04)
-		(end 37.96 50.0275)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-PA11_A3_D3)")
-		(uuid "99b16fe9-adc7-4e66-8783-3ba3a561b1ce")
-	)
-	(segment
-		(start 38.38 38.62)
-		(end 37.96 39.04)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-PA11_A3_D3)")
-		(uuid "9fe49d2a-a865-42e9-b13c-443eee1e0abd")
 	)
 	(zone
 		(net "GND")

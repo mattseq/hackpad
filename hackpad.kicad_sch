@@ -1532,6 +1532,18 @@
 		(color 0 0 0 0)
 		(uuid "f959e87c-381e-4892-ad4b-a4ed6f8e8bcf")
 	)
+	(no_connect
+		(at 50.8 45.72)
+		(uuid "8d429df9-2aa6-4d7b-bcea-b5aa0c195bb5")
+	)
+	(no_connect
+		(at 91.44 30.48)
+		(uuid "b197f960-3e3c-477b-95e2-1d68b01fe87b")
+	)
+	(no_connect
+		(at 91.44 45.72)
+		(uuid "f124f419-0106-41a6-a1cb-c1334b5e67f9")
+	)
 	(wire
 		(pts
 			(xy 46.99 43.18) (xy 50.8 43.18)
@@ -1671,16 +1683,6 @@
 			(type default)
 		)
 		(uuid "56c7b337-a6b6-462a-8513-eb4747e4793d")
-	)
-	(wire
-		(pts
-			(xy 95.25 54.61) (xy 95.25 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c59a69a-5b19-458f-8a77-3d2703305c02")
 	)
 	(wire
 		(pts
@@ -1871,6 +1873,16 @@
 			(type default)
 		)
 		(uuid "ddf2ac6e-5e59-400f-b56e-00318ec3ffde")
+	)
+	(wire
+		(pts
+			(xy 95.25 35.56) (xy 95.25 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e56aed31-b361-4e9e-9e5b-56f5ecfd3d5e")
 	)
 	(wire
 		(pts
@@ -2123,6 +2135,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "DNP"
+			(at 124.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "59b0e9bb-5591-40e7-afd7-7b1848ee90b8")
 		)
@@ -2281,6 +2304,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "DNP"
+			(at 124.46 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16a02b37-85a9-45ff-87f6-a1bc8fd7a69e")
 		)
@@ -2351,6 +2385,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 124.46 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
 			(at 124.46 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2434,6 +2479,17 @@
 		)
 		(property "Description" "SSD1306 OLED module, 0.91 inch, 128x32, I2C"
 			(at 121.92 81.534 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
+			(at 95.25 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2529,6 +2585,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "DNP"
+			(at 34.29 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B"
 			(uuid "8f4128a0-2b00-4701-b993-d59700717fa3")
 		)
@@ -2610,6 +2677,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 34.29 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2907440"
 			(at 34.29 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2768,6 +2846,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 69.85 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "DNP"
 			(at 69.85 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3054,6 +3143,17 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 34.29 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C28310439"
+			(at 34.29 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
