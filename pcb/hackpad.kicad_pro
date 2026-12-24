@@ -526,7 +526,7 @@
       "netlist": "",
       "plot": "gbr/",
       "specctra_dsn": "",
-      "step": "hackpad.step",
+      "step": "production/hackpad.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
