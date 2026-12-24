@@ -6,25 +6,40 @@
 
 HijelHID_BLEKeyboard keyboard("XIAO Keyboard", "DIY");
 
-bool previousState = HIGH;
+constexpr unsigned long PRESS_MS = 1;
+constexpr unsigned long RELEASE_MS = 5;
+
+int lastReading = HIGH;
+int stableState = HIGH;
+unsigned long lastChange = 0;
 
 void setup() {
   pinMode(SWITCH_PIN, INPUT_PULLUP);
   pinMode(LED_PIN, OUTPUT);
-
   keyboard.begin();
 }
 
 void loop() {
-  bool pressed = digitalRead(SWITCH_PIN) == LOW;
+  int reading = digitalRead(SWITCH_PIN);
+  unsigned long now = millis();
 
-  if (pressed && !previousState && keyboard.isConnected()) {
-    keyboard.tap(KEY_SPACE);
+  // restart the timer whenever the raw input changes.
+  if (reading != lastReading) {
+    lastReading = reading;
+    lastChange = now;
   }
 
-  previousState = pressed;
+  // use different debounce times for press and release
+  unsigned long debounceMs = (reading == LOW) ? PRESS_MS : RELEASE_MS;
+
+  // only if reading hasnt changed in the last `debounceMs`
+  if (reading != stableState && now - lastChange >= debounceMs) {
+    stableState = reading;
+
+    if (stableState == LOW && keyboard.isConnected()) {
+      keyboard.tap(KEY_SPACE);
+    }
+  }
 
   digitalWrite(LED_PIN, keyboard.isConnected() ? LOW : HIGH);
-
-  delay(20);
 }
